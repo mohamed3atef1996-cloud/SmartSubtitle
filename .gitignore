@@ -1,0 +1,10 @@
+# ملفات البناء والأدوات المحلية (لا ترفعها إلى GitHub)
+build/
+.gradle/
+app/build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+.DS_Store
